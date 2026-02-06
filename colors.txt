@@ -1,7 +1,0 @@
-Red
-Orange
-yellow 
-green
-blue 
-indigo
-violet
